@@ -1,0 +1,31 @@
+name: 書き下し・訳の誤り
+description: 書き下し・現代語訳の誤りや、よりよい訳の提案
+title: "[修正案] "
+labels: ["修正案"]
+body:
+  - type: markdown
+    attributes:
+      value: 作品の画像は、墨海の作品のページか、このリポジトリの images/・books/ で見られます。わかる範囲で書いてください。
+  - type: input
+    id: where
+    attributes:
+      label: 場所
+      description: "面の番号 (墨海の作品のページの「○ 面」) か、段落の頭の数字"
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: いまの書き下し・訳
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: 直した書き下し・訳
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由・根拠

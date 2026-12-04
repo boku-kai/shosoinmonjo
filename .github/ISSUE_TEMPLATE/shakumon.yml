@@ -1,0 +1,32 @@
+name: 原文の誤り
+description: 原文 (釈文) の読み違い・抜け・順の誤りを知らせる
+title: "[修正案] "
+labels: ["修正案"]
+body:
+  - type: markdown
+    attributes:
+      value: 作品の画像は、墨海の作品のページか、このリポジトリの images/・books/ で見られます。わかる範囲で書いてください。
+  - type: input
+    id: where
+    attributes:
+      label: 場所
+      description: "面の番号 (墨海の作品のページの「○ 面」) か、段落の頭の数字"
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: いまの原文 (直したい所の前後)
+    validations:
+      required: true
+  - type: textarea
+    id: after
+    attributes:
+      label: 直した原文
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: 理由・根拠
+      description: "画像ではどう見えるか、ほかの本・通行の本文ではどうか など"
