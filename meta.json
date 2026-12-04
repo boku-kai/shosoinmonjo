@@ -1,0 +1,92 @@
+{
+ "id": "w070",
+ "repo": "shosoinmonjo",
+ "repository": "https://github.com/boku-kai/shosoinmonjo",
+ "title": "正倉院文書",
+ "writer": "",
+ "script": "",
+ "era": "奈良",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Todaiji_Builder_Document_Shosoin.JPG",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Todaiji_Builder_Document_Shosoin.JPG",
+   "width": 1184,
+   "height": 736,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "ChoyohKakuShikko, published by National Finanncial Agency Printing Firm Lithography, in 1881-1883",
+   "description": "Todaiji temple Document Manuscript. ACE752, In Shosoin Collection in Nara, administrated to Imperial Agency, Japan",
+   "date": "ACE752"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Soukou_Shujitsu.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Soukou_Shujitsu.jpg",
+   "width": 697,
+   "height": 1642,
+   "license": "Public domain",
+   "artist": "Hachiro Onoue",
+   "credit": "History of Japanese Calligraphy",
+   "description": "Soukou Shujitsu",
+   "date": "Published on December 22, 1934"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Tempyo_Biwa_Fu.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Tempyo_Biwa_Fu.jpg",
+   "width": 966,
+   "height": 1410,
+   "license": "Public domain",
+   "artist": "Unknown authorUnknown author",
+   "credit": "\"Shōsōin no Gakki\" 正倉院の楽器 [Musical Instruments of the Imperial Storehouse] (Tōkyo, 1967)",
+   "description": "The \"Tempyō Biwa Fu\" 天平琵琶譜 [Tempyō Lute Score], which is a single-sheet manuscript preserved at the Imperial Storehouse (Shōsōin 正倉院) at Nara in Japan. This is the oldest surviving example of Chinese lute music in Japan, being dated to circa 738. The sheet comprises a fragment of a single tune entit",
+   "date": "circa 738 AD"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w070",
+   "title": "正倉院文書 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Soukou_Shujitsu.jpg",
+   "credit": "Wikimedia Commons 「Soukou Shujitsu.jpg」 Hachiro Onoue / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w070/images/001.jpg",
+     "thumb": "books/cm-w070/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 697,
+     "height": 1642,
+     "rect": [
+      411,
+      60,
+      141,
+      1515
+     ]
+    },
+    {
+     "file": "books/cm-w070/images/001.jpg",
+     "thumb": "books/cm-w070/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 697,
+     "height": 1642,
+     "rect": [
+      150,
+      60,
+      195,
+      640
+     ]
+    }
+   ]
+  }
+ ]
+}
